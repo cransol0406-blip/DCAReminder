@@ -3450,8 +3450,17 @@
         "2026-12-04": {
           "close_confirmed_signals": [],
           "daily_summary_sent": false,
-          "daily_trigger_prices": [],
-          "intraday_signals": []
+          "daily_trigger_prices": [
+            728.0922927856445
+          ],
+          "intraday_signals": [
+            {
+              "count": 1,
+              "sent_at": "2026-12-04T13:05:57.813086-05:00",
+              "signal_type": "daily_drop",
+              "trigger_price": 728.0922927856445
+            }
+          ]
         }
       },
       "months": {
@@ -3807,14 +3816,21 @@
           "weekly_base_count": 5
         },
         "2026-12": {
-          "daily_drop_count": 0,
+          "daily_drop_count": 1,
           "ma20_deviation_sent": false,
           "ma50_deviation_sent": false,
           "monthly_base_close": 732.9199829101562,
           "monthly_drop_count": 0,
           "monthly_summary_sent": false,
           "monthly_trigger_prices": [],
-          "trigger_records": [],
+          "trigger_records": [
+            {
+              "count": 1,
+              "sent_at": "2026-12-04T13:05:57.813086-05:00",
+              "signal_type": "daily_drop",
+              "trigger_price": 728.0922927856445
+            }
+          ],
           "weekly_base_count": 0
         }
       },
@@ -4351,7 +4367,7 @@
           "weekly_summary_sent": true
         },
         "2026-W49": {
-          "daily_drop_count": 0,
+          "daily_drop_count": 1,
           "ma20_deviation_sent": false,
           "ma50_deviation_sent": false,
           "monthly_drop_count": 0,
@@ -4361,6 +4377,12 @@
               "sent_at": "2026-11-30T09:31:25.049244-05:00",
               "signal_type": "weekly_base",
               "trigger_price": null
+            },
+            {
+              "count": 1,
+              "sent_at": "2026-12-04T13:05:57.813086-05:00",
+              "signal_type": "daily_drop",
+              "trigger_price": 728.0922927856445
             }
           ],
           "weekly_base_count": 1,
