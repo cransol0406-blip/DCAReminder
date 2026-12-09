@@ -1257,6 +1257,12 @@
           "daily_summary_sent": true,
           "daily_trigger_prices": [],
           "intraday_signals": []
+        },
+        "2026-12-09": {
+          "close_confirmed_signals": [],
+          "daily_summary_sent": true,
+          "daily_trigger_prices": [],
+          "intraday_signals": []
         }
       },
       "months": {
@@ -3518,6 +3524,12 @@
           ]
         },
         "2026-12-08": {
+          "close_confirmed_signals": [],
+          "daily_summary_sent": true,
+          "daily_trigger_prices": [],
+          "intraday_signals": []
+        },
+        "2026-12-09": {
           "close_confirmed_signals": [],
           "daily_summary_sent": true,
           "daily_trigger_prices": [],
