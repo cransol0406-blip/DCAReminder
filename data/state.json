@@ -1267,8 +1267,17 @@
         "2026-12-10": {
           "close_confirmed_signals": [],
           "daily_summary_sent": false,
-          "daily_trigger_prices": [],
-          "intraday_signals": []
+          "daily_trigger_prices": [
+            640.6162023925781
+          ],
+          "intraday_signals": [
+            {
+              "count": 1,
+              "sent_at": "2026-12-10T11:46:08.590986-05:00",
+              "signal_type": "daily_drop",
+              "trigger_price": 640.6162023925781
+            }
+          ]
         }
       },
       "months": {
@@ -1718,7 +1727,7 @@
           "weekly_base_count": 5
         },
         "2026-12": {
-          "daily_drop_count": 1,
+          "daily_drop_count": 2,
           "ma20_deviation_sent": false,
           "ma50_deviation_sent": false,
           "monthly_base_close": 658.1500244140625,
@@ -1737,6 +1746,12 @@
               "sent_at": "2026-12-07T09:31:17.849183-05:00",
               "signal_type": "weekly_base",
               "trigger_price": null
+            },
+            {
+              "count": 1,
+              "sent_at": "2026-12-10T11:46:08.590986-05:00",
+              "signal_type": "daily_drop",
+              "trigger_price": 640.6162023925781
             }
           ],
           "weekly_base_count": 1
@@ -2382,7 +2397,7 @@
           "weekly_summary_sent": true
         },
         "2026-W50": {
-          "daily_drop_count": 0,
+          "daily_drop_count": 1,
           "ma20_deviation_sent": false,
           "ma50_deviation_sent": false,
           "monthly_drop_count": 0,
@@ -2392,6 +2407,12 @@
               "sent_at": "2026-12-07T09:31:17.849183-05:00",
               "signal_type": "weekly_base",
               "trigger_price": null
+            },
+            {
+              "count": 1,
+              "sent_at": "2026-12-10T11:46:08.590986-05:00",
+              "signal_type": "daily_drop",
+              "trigger_price": 640.6162023925781
             }
           ],
           "weekly_base_count": 1,
