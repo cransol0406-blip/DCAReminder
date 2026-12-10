@@ -1266,7 +1266,7 @@
         },
         "2026-12-10": {
           "close_confirmed_signals": [],
-          "daily_summary_sent": false,
+          "daily_summary_sent": true,
           "daily_trigger_prices": [
             640.6162023925781
           ],
@@ -3564,7 +3564,7 @@
         },
         "2026-12-10": {
           "close_confirmed_signals": [],
-          "daily_summary_sent": false,
+          "daily_summary_sent": true,
           "daily_trigger_prices": [
             713.87875
           ],
