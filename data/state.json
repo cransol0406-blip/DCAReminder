@@ -1278,6 +1278,12 @@
               "trigger_price": 640.6162023925781
             }
           ]
+        },
+        "2026-12-11": {
+          "close_confirmed_signals": [],
+          "daily_summary_sent": true,
+          "daily_trigger_prices": [],
+          "intraday_signals": []
         }
       },
       "months": {
@@ -2417,7 +2423,7 @@
           ],
           "weekly_base_count": 1,
           "weekly_base_sent": true,
-          "weekly_summary_sent": false
+          "weekly_summary_sent": true
         }
       }
     },
@@ -3576,6 +3582,12 @@
               "trigger_price": 713.87875
             }
           ]
+        },
+        "2026-12-11": {
+          "close_confirmed_signals": [],
+          "daily_summary_sent": true,
+          "daily_trigger_prices": [],
+          "intraday_signals": []
         }
       },
       "months": {
@@ -4537,7 +4549,7 @@
           ],
           "weekly_base_count": 1,
           "weekly_base_sent": true,
-          "weekly_summary_sent": false
+          "weekly_summary_sent": true
         }
       }
     }
