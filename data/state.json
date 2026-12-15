@@ -1297,6 +1297,12 @@
               "trigger_price": null
             }
           ]
+        },
+        "2026-12-15": {
+          "close_confirmed_signals": [],
+          "daily_summary_sent": false,
+          "daily_trigger_prices": [],
+          "intraday_signals": []
         }
       },
       "months": {
@@ -3637,6 +3643,19 @@
               "trigger_price": null
             }
           ]
+        },
+        "2026-12-15": {
+          "close_confirmed_signals": [],
+          "daily_summary_sent": false,
+          "daily_trigger_prices": [],
+          "intraday_signals": [
+            {
+              "count": 1,
+              "sent_at": "2026-12-15T10:11:06.766636-05:00",
+              "signal_type": "monthly_drop",
+              "trigger_price": 696.2739837646484
+            }
+          ]
         }
       },
       "months": {
@@ -3996,9 +4015,11 @@
           "ma20_deviation_sent": false,
           "ma50_deviation_sent": false,
           "monthly_base_close": 732.9199829101562,
-          "monthly_drop_count": 0,
+          "monthly_drop_count": 1,
           "monthly_summary_sent": false,
-          "monthly_trigger_prices": [],
+          "monthly_trigger_prices": [
+            696.2739837646484
+          ],
           "trigger_records": [
             {
               "count": 1,
@@ -4023,6 +4044,12 @@
               "sent_at": "2026-12-14T09:31:29.779985-05:00",
               "signal_type": "weekly_base",
               "trigger_price": null
+            },
+            {
+              "count": 1,
+              "sent_at": "2026-12-15T10:11:06.766636-05:00",
+              "signal_type": "monthly_drop",
+              "trigger_price": 696.2739837646484
             }
           ],
           "weekly_base_count": 2
@@ -4610,13 +4637,19 @@
           "daily_drop_count": 0,
           "ma20_deviation_sent": false,
           "ma50_deviation_sent": false,
-          "monthly_drop_count": 0,
+          "monthly_drop_count": 1,
           "trigger_records": [
             {
               "count": null,
               "sent_at": "2026-12-14T09:31:29.779985-05:00",
               "signal_type": "weekly_base",
               "trigger_price": null
+            },
+            {
+              "count": 1,
+              "sent_at": "2026-12-15T10:11:06.766636-05:00",
+              "signal_type": "monthly_drop",
+              "trigger_price": 696.2739837646484
             }
           ],
           "weekly_base_count": 1,
