@@ -1300,7 +1300,7 @@
         },
         "2026-12-15": {
           "close_confirmed_signals": [],
-          "daily_summary_sent": false,
+          "daily_summary_sent": true,
           "daily_trigger_prices": [],
           "intraday_signals": []
         }
@@ -3646,7 +3646,7 @@
         },
         "2026-12-15": {
           "close_confirmed_signals": [],
-          "daily_summary_sent": false,
+          "daily_summary_sent": true,
           "daily_trigger_prices": [],
           "intraday_signals": [
             {
